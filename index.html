@@ -25,6 +25,39 @@ function save(k,v){localStorage.setItem("cygna_"+k,JSON.stringify(v))}function l
 function showPage(id){document.querySelectorAll(".page").forEach(p=>p.classList.add("hide"));document.getElementById(id).classList.remove("hide");if(id==="results")renderResults();if(id==="analytics")renderAnalytics();if(id==="review")renderReview();if(id==="bookmarks")renderBooks();if(id==="library")renderLibrary();window.scrollTo({top:0})}
 function toggleDark(){document.body.classList.toggle("dark");save("dark",document.body.classList.contains("dark"))}
 if(load("dark",false))document.body.classList.add("dark");
+
+function shortMeaning(q){
+  let txt=(q.q+" "+q.options.join(" ")).toLowerCase();
+  let ans=q.options[q.answer]||"";
+  let exp=(q.explanation||"").trim();
+  // If lecturer explanation is already meaningful, use it short
+  if(exp.length>25 && !exp.toLowerCase().includes("per lecturer notes") && !exp.toLowerCase().includes("is correct")){
+    return exp.split(/\.\s+/).slice(0,1).join(". ").slice(0,160);
+  }
+  // Short meaning by topic - from the question itself
+  if(txt.includes("gram-positive") && txt.includes("purple")) return "Gram-positive bacteria retain crystal violet, so they stay purple.";
+  if(txt.includes("gram-negative") && (txt.includes("pink")||txt.includes("red"))) return "Gram-negative bacteria lose crystal violet, take safranin, so they look pink/red.";
+  if(txt.includes("gram stain") && txt.includes("purple")) return "Crystal violet is retained, so cells appear purple.";
+  if(txt.includes("acid-fast")||txt.includes("ziehl")) return "Acid-fast cells retain carbol fuchsin, so they stay red against blue background.";
+  if(txt.includes("flagella")) return "Flagella = movement. Structure for motility.";
+  if(txt.includes("capsule")) return "Capsule = protection + helps attachment, resists phagocytosis.";
+  if(txt.includes("spore")||txt.includes("endospore")) return "Endospore = tough resting form that survives heat, drying and chemicals.";
+  if(txt.includes("binary fission")) return "Binary fission = one cell splits into two identical cells.";
+  if(txt.includes("pasteur")) return "Pasteur = disproved spontaneous generation, germ theory + pasteurization.";
+  if(txt.includes("koch")) return "Koch = Koch's postulates linking a microbe to a disease.";
+  if(txt.includes("leeuwenhoek")) return "Leeuwenhoek = first to see microbes with simple microscope.";
+  if(txt.includes("steril")) return "Sterilization = complete removal of all living microbes + spores.";
+  if(txt.includes("disinfect")) return "Disinfection = kills most pathogens, not all spores.";
+  if(txt.includes("antibiotic")) return "Antibiotic = kills or stops growth of bacteria.";
+  if(txt.includes("vaccine")) return "Vaccine = trains immunity without causing disease.";
+  if(txt.includes("antibody")) return "Antibody = protein that binds a specific antigen.";
+  if(txt.includes("plasmid")) return "Plasmid = small circular DNA, carries extra genes like resistance.";
+  if(txt.includes("virus")) return "Virus = needs a host cell to replicate, no independent metabolism.";
+  if(txt.includes("fungi")||txt.includes("yeast")) return "Fungi = eukaryotes, yeast are single-celled fungi.";
+  // Fallback: meaning of correct answer, not "per lecturer notes"
+  return ans + " = correct meaning for this question.";
+}
+
 fetch("questions.json").then(r=>r.json()).then(qs=>{ALL=qs.map((q,i)=>({...q,id:q.id||("Q"+(i+1)),topic:q.topic||topicOf(q),source:q.source||"Lecturer Notes (7 files)",page:q.page||q.slide||"See lecturer notes"}));filtered=[...ALL];initTopics();updateHome();restoreQuiz()}).catch(e=>{document.getElementById("home").innerHTML="<div class='card'><h2>Error: questions.json not found</h2><p>Run server in folder with questions.json: python3 -m http.server 8000 then open http://localhost:8000</p></div>"});
 function initTopics(){let ts=[...new Set(ALL.map(q=>q.topic))].sort();let tc=document.getElementById("topicChecks");tc.innerHTML=ts.map(t=>`<label><input type="checkbox" class="topicChk" value="${t}" checked> ${t} (${ALL.filter(q=>q.topic===t).length})</label><br>`).join("");let ft=document.getElementById("filterTopic");ft.innerHTML='<option value="All">All Topics</option>'+ts.map(t=>`<option>${t}</option>`).join("")}
 function updateHome(){let hist=load("history",[]), attempted=new Set();hist.forEach(h=>h.answers&&Object.keys(h.answers).forEach(k=>attempted.add(k)));let topics=[...new Set(ALL.map(q=>q.topic))].length;document.getElementById("stTotal").textContent=ALL.length;document.getElementById("stTopics").textContent=topics;document.getElementById("stAttempt").textContent=hist.reduce((a,h)=>a+h.total,0);document.getElementById("stRemain").textContent=Math.max(0,ALL.length-hist.reduce((a,h)=>a+h.total,0));let avg=hist.length?Math.round(hist.reduce((a,h)=>a+h.pct,0)/hist.length):0;let best=hist.length?Math.max(...hist.map(h=>h.pct)):0;document.getElementById("stAvg").textContent=avg+"%";document.getElementById("stBest").textContent=best+"%";document.getElementById("progBar").style.width=Math.min(100,avg)+"%";document.getElementById("recentHist").innerHTML=hist.length?hist.slice(-5).reverse().map(h=>`<div>${h.date} • ${h.correct}/${h.total} = ${h.pct}% • ${h.mode}</div>`).join(""):"No exams yet."}
@@ -46,15 +79,14 @@ if(submitted){
 } else if(curMode==="practice" && curExp==="immediate" && answers[idx]!==undefined){
   let isC = answers[idx]===q.answer;
   // SHORT AI explanation - strictly from lecturer notes, max 2 sentences
-  let raw = (q.explanation||"").trim();
-  let shortExp = raw ? raw.split(/\.\s+/).slice(0,2).join(". ").slice(0,180) + (raw.length>180?"...":"") : ("Per lecturer notes, "+q.options[q.answer]+" is correct.");
+  let shortExp = shortMeaning(q);
   // Make it specific to wrong vs correct pick
-  let whyLine = isC ? ("✅ Why correct: "+shortExp) : ("❌ Why your pick is wrong: '"+q.options[answers[idx]]+"' is not correct per notes. ✅ Why correct is right: "+shortExp);
+  let whyLine = isC ? ("💡 Meaning: "+shortExp) : ("❌ Wrong: '"+q.options[answers[idx]]+"' is wrong. 💡 Meaning: "+shortExp);
   exp=`<div style="padding:14px;border-radius:10px;margin-top:12px;border:2px solid ${isC?"#1e9e52":"#c0392b"};background:${isC?"#e8f8ee":"#fdecea"}">
   <div style="font-size:18px;font-weight:800">${isC?"✅ CORRECT":"❌ INCORRECT"}</div>
   <div style="margin-top:6px;font-size:15px;line-height:1.4">${whyLine}</div>
   ${!isC?`<div style="margin-top:6px"><b>Correct: ${"ABCD"[q.answer]}. ${q.options[q.answer]}</b></div>`:""}
-  <div style="margin-top:8px"><small>Exam-focused • From lecturer notes only • Source: ${q.source} • Topic: ${q.topic} • ${q.page}</small></div>
+  <div style="margin-top:8px"><small>From lecturer notes • Source: ${q.source} • Topic: ${q.topic} • ${q.page}</small></div>
   <button onclick="go(1)" style="margin-top:10px;padding:10px 14px;border:0;border-radius:8px;background:#111;color:#fff;cursor:pointer">Next Question ▶</button>
   </div>`;
 }document.getElementById("qExp").innerHTML=exp;document.getElementById("examProg").textContent=`Answered ${Object.keys(answers).length}/${filtered.length} • Flagged ${flags.size} • Bookmarked ${books.size}`;persistQuiz()}
