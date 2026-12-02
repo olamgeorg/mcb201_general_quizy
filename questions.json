@@ -1,0 +1,3602 @@
+[
+  {
+    "q": "Who is regarded as the father of microbiology for first observing microbes with a microscope?",
+    "options": [
+      "Robert Hooke",
+      "Antonie van Leeuwenhoek",
+      "Louis Pasteur",
+      "Robert Koch"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "Leeuwenhoek first observed 'animalcules' with his simple microscope."
+  },
+  {
+    "q": "Leeuwenhoek called the tiny organisms he saw as?",
+    "options": [
+      "Germs",
+      "Animalcules",
+      "Bacteria",
+      "Protozoa"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "He called them animalcules."
+  },
+  {
+    "q": "Who coined the term 'cell' after observing cork?",
+    "options": [
+      "Leeuwenhoek",
+      "Pasteur",
+      "Robert Hooke",
+      "Koch"
+    ],
+    "answer": 2,
+    "topic": "History",
+    "explain": "Hooke observed cork cells in 1665."
+  },
+  {
+    "q": "The theory of spontaneous generation stated that life arises from?",
+    "options": [
+      "Other life",
+      "Non-living matter",
+      "Air only",
+      "Water only"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "Spontaneous generation = life from non-living matter."
+  },
+  {
+    "q": "Who disproved spontaneous generation with swan-neck flask experiment?",
+    "options": [
+      "Koch",
+      "Pasteur",
+      "Lister",
+      "Jenner"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "Pasteur's swan-neck flask disproved it."
+  },
+  {
+    "q": "Pasteur is associated with which process for milk preservation?",
+    "options": [
+      "Sterilization",
+      "Pasteurization",
+      "Filtration",
+      "Irradiation"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "Pasteurization heats milk to kill pathogens."
+  },
+  {
+    "q": "Who proposed Germ Theory of Disease?",
+    "options": [
+      "Pasteur",
+      "Hooke",
+      "Leeuwenhoek",
+      "Tyndall"
+    ],
+    "answer": 0,
+    "topic": "History",
+    "explain": "Pasteur proposed germ theory."
+  },
+  {
+    "q": "Koch's postulates are used to?",
+    "options": [
+      "Classify fungi",
+      "Prove a microbe causes a disease",
+      "Stain bacteria",
+      "Preserve food"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "Koch's postulates link microbe to disease."
+  },
+  {
+    "q": "First postulate of Koch states microbe must be?",
+    "options": [
+      "Found in all cases of disease",
+      "Absent in disease",
+      "Killed by heat",
+      "Seen in soil"
+    ],
+    "answer": 0,
+    "topic": "History",
+    "explain": "Must be found in every case of the disease."
+  },
+  {
+    "q": "Who developed pure culture techniques using agar?",
+    "options": [
+      "Pasteur",
+      "Koch",
+      "Lister",
+      "Fleming"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "Koch developed solid media and pure culture."
+  },
+  {
+    "q": "Agar was suggested by?",
+    "options": [
+      "Fanny Hesse",
+      "Koch's wife",
+      "Pasteur",
+      "Leeuwenhoek"
+    ],
+    "answer": 0,
+    "topic": "History",
+    "explain": "Fanny Hesse suggested agar."
+  },
+  {
+    "q": "Who discovered penicillin from Penicillium?",
+    "options": [
+      "Fleming",
+      "Koch",
+      "Pasteur",
+      "Lister"
+    ],
+    "answer": 0,
+    "topic": "History",
+    "explain": "Alexander Fleming discovered penicillin in 1928."
+  },
+  {
+    "q": "Joseph Lister introduced?",
+    "options": [
+      "Vaccination",
+      "Antiseptic surgery",
+      "Pasteurization",
+      "Gram stain"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "Lister introduced carbolic acid antiseptic surgery."
+  },
+  {
+    "q": "Edward Jenner is known for?",
+    "options": [
+      "Smallpox vaccine",
+      "Rabies vaccine",
+      "Penicillin",
+      "Germ theory"
+    ],
+    "answer": 0,
+    "topic": "History",
+    "explain": "Jenner developed smallpox vaccine from cowpox."
+  },
+  {
+    "q": "Who developed rabies vaccine?",
+    "options": [
+      "Jenner",
+      "Pasteur",
+      "Koch",
+      "Lister"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "Pasteur developed rabies vaccine."
+  },
+  {
+    "q": "The microscope was improved by?",
+    "options": [
+      "Leeuwenhoek",
+      "Abbe",
+      "Hooke",
+      "Pasteur"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "Ernst Abbe improved optics / resolution."
+  },
+  {
+    "q": "Total magnification = ?",
+    "options": [
+      "Objective x Eyepiece",
+      "Objective + Eyepiece",
+      "Objective - Eyepiece",
+      "Objective / Eyepiece"
+    ],
+    "answer": 0,
+    "topic": "History",
+    "explain": "Total = objective x eyepiece."
+  },
+  {
+    "q": "Resolution of microscope is ability to?",
+    "options": [
+      "Magnify",
+      "Distinguish two close objects",
+      "Stain cells",
+      "Kill microbes"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "Resolution distinguishes two close points."
+  },
+  {
+    "q": "Oil immersion objective magnification is?",
+    "options": [
+      "10x",
+      "40x",
+      "100x",
+      "4x"
+    ],
+    "answer": 2,
+    "topic": "History",
+    "explain": "Oil immersion is 100x."
+  },
+  {
+    "q": "Who first saw bacteria in dental plaque?",
+    "options": [
+      "Pasteur",
+      "Leeuwenhoek",
+      "Koch",
+      "Hooke"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "Leeuwenhoek saw bacteria from his teeth."
+  },
+  {
+    "q": "Biogenesis theory states life comes from?",
+    "options": [
+      "Pre-existing life",
+      "Non-living matter",
+      "Air",
+      "Spontaneous"
+    ],
+    "answer": 0,
+    "topic": "History",
+    "explain": "Biogenesis: life from life."
+  },
+  {
+    "q": "Redi's experiment with meat and maggots disproved?",
+    "options": [
+      "Biogenesis",
+      "Spontaneous generation",
+      "Germ theory",
+      "Cell theory"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "Redi disproved spontaneous generation."
+  },
+  {
+    "q": "Tyndall's contribution was about?",
+    "options": [
+      "Dust carries germs",
+      "Penicillin",
+      "Vaccine",
+      "Staining"
+    ],
+    "answer": 0,
+    "topic": "History",
+    "explain": "Tyndall showed dust carries microbes."
+  },
+  {
+    "q": "Needham's experiment supported?",
+    "options": [
+      "Spontaneous generation",
+      "Biogenesis",
+      "Germ theory",
+      "Pasteurization"
+    ],
+    "answer": 0,
+    "topic": "History",
+    "explain": "Needham's boiled broth became cloudy."
+  },
+  {
+    "q": "Spallanzani showed sealed broth remained sterile because?",
+    "options": [
+      "No air",
+      "No microbes entered",
+      "Heat killed germs",
+      "No nutrients"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "Sealed flasks prevented entry."
+  },
+  {
+    "q": "Golden Age of Microbiology was mainly in?",
+    "options": [
+      "1600s",
+      "1800s late",
+      "1900s",
+      "1500s"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "Late 1800s was golden age."
+  },
+  {
+    "q": "Who discovered Mycobacterium tuberculosis?",
+    "options": [
+      "Pasteur",
+      "Koch",
+      "Fleming",
+      "Lister"
+    ],
+    "answer": 1,
+    "topic": "History",
+    "explain": "Koch discovered TB bacillus."
+  },
+  {
+    "q": "Vibrio cholerae was discovered by?",
+    "options": [
+      "Koch",
+      "Pasteur",
+      "Jenner",
+      "Hooke"
+    ],
+    "answer": 0,
+    "topic": "History",
+    "explain": "Koch identified cholera vibrio."
+  },
+  {
+    "q": "Anthrax bacillus was studied by?",
+    "options": [
+      "Koch",
+      "Pasteur",
+      "Leeuwenhoek",
+      "Fleming"
+    ],
+    "answer": 0,
+    "topic": "History",
+    "explain": "Koch worked on anthrax."
+  },
+  {
+    "q": "Cell theory was proposed by Schleiden and?",
+    "options": [
+      "Schwann",
+      "Pasteur",
+      "Koch",
+      "Hooke"
+    ],
+    "answer": 0,
+    "topic": "History",
+    "explain": "Schleiden and Schwann proposed cell theory."
+  },
+  {
+    "q": "Prokaryote means?",
+    "options": [
+      "True nucleus",
+      "Before nucleus",
+      "After nucleus",
+      "No cell"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Pro = before, karyon = nucleus."
+  },
+  {
+    "q": "Prokaryotes lack?",
+    "options": [
+      "Cell wall",
+      "Membrane-bound nucleus",
+      "Cytoplasm",
+      "Ribosomes"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "No true nucleus or membrane organelles."
+  },
+  {
+    "q": "Eukaryotes have?",
+    "options": [
+      "Nucleoid",
+      "True nucleus",
+      "No mitochondria",
+      "70S ribosomes"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "True nucleus with nuclear membrane."
+  },
+  {
+    "q": "Bacterial ribosome size is?",
+    "options": [
+      "80S",
+      "70S",
+      "60S",
+      "50S"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Bacteria have 70S ribosomes."
+  },
+  {
+    "q": "Human ribosome size is?",
+    "options": [
+      "70S",
+      "80S",
+      "90S",
+      "60S"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Eukaryotic ribosomes are 80S."
+  },
+  {
+    "q": "Bacterial DNA is usually?",
+    "options": [
+      "Linear",
+      "Circular",
+      "Double helix in nucleus",
+      "RNA only"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Circular chromosome in nucleoid."
+  },
+  {
+    "q": "Nucleoid is?",
+    "options": [
+      "True nucleus",
+      "Region with DNA",
+      "Mitochondria",
+      "Vacuole"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Nucleoid holds circular DNA."
+  },
+  {
+    "q": "Plasmid is?",
+    "options": [
+      "Chromosome",
+      "Small extra DNA circle",
+      "Ribosome",
+      "Capsule"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Plasmid carries extra genes like antibiotic resistance."
+  },
+  {
+    "q": "Peptidoglycan is found in?",
+    "options": [
+      "Fungi",
+      "Bacteria",
+      "Viruses",
+      "Protozoa"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Bacterial wall is peptidoglycan."
+  },
+  {
+    "q": "Fungal cell wall is made of?",
+    "options": [
+      "Peptidoglycan",
+      "Chitin and glucans",
+      "Cellulose",
+      "Protein only"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Fungi have chitin."
+  },
+  {
+    "q": "Which is prokaryotic?",
+    "options": [
+      "Yeast",
+      "Bacteria",
+      "Mould",
+      "Algae"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Bacteria are prokaryotes."
+  },
+  {
+    "q": "Which is eukaryotic?",
+    "options": [
+      "E. coli",
+      "Staphylococcus",
+      "Candida",
+      "Bacillus"
+    ],
+    "answer": 2,
+    "topic": "Prokaryotes",
+    "explain": "Candida is a fungus, eukaryotic."
+  },
+  {
+    "q": "Mitochondria are found in?",
+    "options": [
+      "Bacteria",
+      "Eukaryotes",
+      "Viruses",
+      "Archaea only"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Eukaryotes have mitochondria."
+  },
+  {
+    "q": "Bacteria reproduce mainly by?",
+    "options": [
+      "Budding",
+      "Binary fission",
+      "Spores only",
+      "Mitosis"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Binary fission."
+  },
+  {
+    "q": "Binary fission produces?",
+    "options": [
+      "4 cells",
+      "2 identical cells",
+      "Sex cells",
+      "Spores"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "One divides into two."
+  },
+  {
+    "q": "Bacteria size range is about?",
+    "options": [
+      "0.5-5 micrometres",
+      "50-500 micrometres",
+      "1-2 mm",
+      "0.01 micrometre"
+    ],
+    "answer": 0,
+    "topic": "Prokaryotes",
+    "explain": "Bacteria 0.5-5 um."
+  },
+  {
+    "q": "Eukaryotic cell is generally?",
+    "options": [
+      "Smaller than prokaryotic",
+      "Larger than prokaryotic",
+      "Same size",
+      "No cytoplasm"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Eukaryotes larger."
+  },
+  {
+    "q": "Flagella function is?",
+    "options": [
+      "Attachment",
+      "Movement",
+      "Protection",
+      "DNA transfer"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Flagella for motility."
+  },
+  {
+    "q": "Pili function is?",
+    "options": [
+      "Movement",
+      "Attachment and conjugation",
+      "Photosynthesis",
+      "Respiration"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Pili attach and transfer DNA."
+  },
+  {
+    "q": "Capsule protects against?",
+    "options": [
+      "Heat",
+      "Phagocytosis",
+      "Acid",
+      "Light"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Capsule resists phagocytes."
+  },
+  {
+    "q": "Endospore is formed by?",
+    "options": [
+      "E. coli",
+      "Bacillus and Clostridium",
+      "Staphylococcus",
+      "Streptococcus"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Bacillus and Clostridium form spores."
+  },
+  {
+    "q": "Endospores survive?",
+    "options": [
+      "Boiling and drying",
+      "Only cold",
+      "Only acid",
+      "Only in host"
+    ],
+    "answer": 0,
+    "topic": "Prokaryotes",
+    "explain": "Spores are highly resistant."
+  },
+  {
+    "q": "Mesosomes are invaginations of?",
+    "options": [
+      "Cell wall",
+      "Plasma membrane",
+      "Nucleus",
+      "Capsule"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Plasma membrane invaginations."
+  },
+  {
+    "q": "Bacterial cytoplasm contains?",
+    "options": [
+      "Nucleus",
+      "Ribosomes and enzymes",
+      "Mitochondria",
+      "Chloroplast"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Cytoplasm has ribosomes."
+  },
+  {
+    "q": "Which lacks cell wall?",
+    "options": [
+      "Bacteria",
+      "Mycoplasma",
+      "Fungi",
+      "Algae"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Mycoplasma lacks wall."
+  },
+  {
+    "q": "Ergosterol is in membrane of?",
+    "options": [
+      "Bacteria",
+      "Fungi",
+      "Viruses",
+      "Archaea"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Fungal membrane has ergosterol."
+  },
+  {
+    "q": "Viruses are?",
+    "options": [
+      "Prokaryotic",
+      "Eukaryotic",
+      "Acellular",
+      "Bacterial"
+    ],
+    "answer": 2,
+    "topic": "Prokaryotes",
+    "explain": "Viruses are acellular."
+  },
+  {
+    "q": "Viruses contain?",
+    "options": [
+      "DNA or RNA, never both",
+      "Both DNA and RNA",
+      "Only protein",
+      "Only lipids"
+    ],
+    "answer": 0,
+    "topic": "Prokaryotes",
+    "explain": "Virus has DNA or RNA."
+  },
+  {
+    "q": "Protozoa are?",
+    "options": [
+      "Prokaryotic",
+      "Eukaryotic unicellular",
+      "Acellular",
+      "Bacterial"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Protozoa are eukaryotic."
+  },
+  {
+    "q": "Algae are mainly?",
+    "options": [
+      "Prokaryotic",
+      "Eukaryotic photosynthetic",
+      "Acellular",
+      "Animal"
+    ],
+    "answer": 1,
+    "topic": "Prokaryotes",
+    "explain": "Algae are eukaryotic photosynthetic."
+  },
+  {
+    "q": "Prokaryotes are divided into?",
+    "options": [
+      "Bacteria and Fungi",
+      "Archaea and Eubacteria",
+      "Viruses and Bacteria",
+      "Algae and Protozoa"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "Archaea and Eubacteria (true bacteria)."
+  },
+  {
+    "q": "Archaea were first thought to be bacteria because they?",
+    "options": [
+      "Look similar",
+      "Have nucleus",
+      "Are eukaryotic",
+      "Have chitin"
+    ],
+    "answer": 0,
+    "topic": "Archaea",
+    "explain": "Morphologically similar."
+  },
+  {
+    "q": "Archaea live mainly in?",
+    "options": [
+      "Normal soil only",
+      "Extreme environments",
+      "Human gut only",
+      "Ocean surface only"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "Extremophiles."
+  },
+  {
+    "q": "Methanogens produce?",
+    "options": [
+      "Oxygen",
+      "Methane",
+      "Carbon dioxide only",
+      "Lactic acid"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "Methanogens produce methane."
+  },
+  {
+    "q": "Halophiles live in?",
+    "options": [
+      "High salt",
+      "High acid",
+      "High cold",
+      "High pressure"
+    ],
+    "answer": 0,
+    "topic": "Archaea",
+    "explain": "Halophiles = salt lovers."
+  },
+  {
+    "q": "Thermophiles live in?",
+    "options": [
+      "Cold",
+      "Hot",
+      "Acid",
+      "Salt"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "Thermophiles love heat."
+  },
+  {
+    "q": "Archaeal cell wall lacks?",
+    "options": [
+      "Protein",
+      "Peptidoglycan",
+      "Lipid",
+      "DNA"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "No peptidoglycan in Archaea."
+  },
+  {
+    "q": "Archaeal membrane lipids are?",
+    "options": [
+      "Ester-linked",
+      "Ether-linked",
+      "No lipids",
+      "Cholesterol"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "Ether-linked lipids."
+  },
+  {
+    "q": "Eubacteria cell wall contains?",
+    "options": [
+      "Chitin",
+      "Peptidoglycan",
+      "Cellulose",
+      "Ether lipids"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "Eubacteria have peptidoglycan."
+  },
+  {
+    "q": "Eubacteria membrane lipids are?",
+    "options": [
+      "Ether-linked",
+      "Ester-linked",
+      "No lipids",
+      "Protein"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "Ester-linked."
+  },
+  {
+    "q": "Which is an Archaea example?",
+    "options": [
+      "E. coli",
+      "Methanobacterium",
+      "Staphylococcus",
+      "Bacillus"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "Methanobacterium is archaeon."
+  },
+  {
+    "q": "Which is Eubacteria?",
+    "options": [
+      "Sulfolobus",
+      "Halobacterium",
+      "E. coli",
+      "Methanococcus"
+    ],
+    "answer": 2,
+    "topic": "Archaea",
+    "explain": "E. coli is true bacteria."
+  },
+  {
+    "q": "Archaea ribosomes resemble?",
+    "options": [
+      "Bacterial only",
+      "Eukaryotic more",
+      "No ribosomes",
+      "Viral"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "Archaeal machinery more eukaryotic-like."
+  },
+  {
+    "q": "Extreme halophile example?",
+    "options": [
+      "Methanogen",
+      "Halobacterium",
+      "E. coli",
+      "Streptomyces"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "Halobacterium."
+  },
+  {
+    "q": "Thermoacidophiles live in?",
+    "options": [
+      "Hot and acidic",
+      "Cold and salty",
+      "Neutral and cold",
+      "Dry and cold"
+    ],
+    "answer": 0,
+    "topic": "Archaea",
+    "explain": "Hot acid springs."
+  },
+  {
+    "q": "Archaea are more closely related to?",
+    "options": [
+      "Bacteria",
+      "Eukaryotes",
+      "Viruses",
+      "Fungi only"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "Genetically closer to eukaryotes."
+  },
+  {
+    "q": "Three-domain system was proposed by?",
+    "options": [
+      "Whittaker",
+      "Carl Woese",
+      "Linnaeus",
+      "Koch"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "Woese proposed three domains."
+  },
+  {
+    "q": "Three domains are?",
+    "options": [
+      "Bacteria, Archaea, Eukarya",
+      "Bacteria, Fungi, Viruses",
+      "Plants, Animals, Fungi",
+      "Prokaryotes, Eukaryotes, Viruses"
+    ],
+    "answer": 0,
+    "topic": "Archaea",
+    "explain": "Bacteria, Archaea, Eukarya."
+  },
+  {
+    "q": "16S rRNA was used to classify Archaea because it?",
+    "options": [
+      "Changes fast",
+      "Is conserved",
+      "Is absent",
+      "Is plasmid"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "Conserved rRNA for phylogeny."
+  },
+  {
+    "q": "Archaea do NOT cause?",
+    "options": [
+      "Known human diseases",
+      "Methane production",
+      "Extreme survival",
+      "Biogas"
+    ],
+    "answer": 0,
+    "topic": "Archaea",
+    "explain": "No known archaeal human pathogens."
+  },
+  {
+    "q": "Eubacteria include?",
+    "options": [
+      "Cyanobacteria",
+      "Methanogens",
+      "Halophiles",
+      "Thermoacidophiles"
+    ],
+    "answer": 0,
+    "topic": "Archaea",
+    "explain": "Cyanobacteria are eubacteria."
+  },
+  {
+    "q": "Cyanobacteria do?",
+    "options": [
+      "Photosynthesis",
+      "Methane production",
+      "Salt tolerance",
+      "No photosynthesis"
+    ],
+    "answer": 0,
+    "topic": "Archaea",
+    "explain": "Photosynthetic bacteria."
+  },
+  {
+    "q": "Archaea cell membrane is more stable in extremes due to?",
+    "options": [
+      "Ether bonds",
+      "Peptidoglycan",
+      "Chitin",
+      "Cellulose"
+    ],
+    "answer": 0,
+    "topic": "Archaea",
+    "explain": "Ether bonds stable."
+  },
+  {
+    "q": "Sulfolobus is?",
+    "options": [
+      "Methanogen",
+      "Thermoacidophile",
+      "Halophile",
+      "Eubacteria"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "Sulfolobus lives hot acid."
+  },
+  {
+    "q": "Psychrophiles in Archaea live in?",
+    "options": [
+      "Hot",
+      "Cold",
+      "Salt",
+      "Acid"
+    ],
+    "answer": 1,
+    "topic": "Archaea",
+    "explain": "Cold lovers."
+  },
+  {
+    "q": "Gram stain was developed by?",
+    "options": [
+      "Koch",
+      "Hans Christian Gram",
+      "Pasteur",
+      "Fleming"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Gram in 1884."
+  },
+  {
+    "q": "Gram-positive bacteria appear?",
+    "options": [
+      "Pink",
+      "Purple",
+      "Red",
+      "Colourless"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Retain crystal violet, purple."
+  },
+  {
+    "q": "Gram-negative appear?",
+    "options": [
+      "Purple",
+      "Pink/red",
+      "Blue",
+      "Green"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Take safranin, pink."
+  },
+  {
+    "q": "Primary stain in Gram stain is?",
+    "options": [
+      "Safranin",
+      "Crystal violet",
+      "Iodine",
+      "Alcohol"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Crystal violet primary."
+  },
+  {
+    "q": "Mordant in Gram stain is?",
+    "options": [
+      "Alcohol",
+      "Iodine",
+      "Safranin",
+      "Crystal violet"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Iodine is mordant."
+  },
+  {
+    "q": "Decolorizer in Gram stain is?",
+    "options": [
+      "Iodine",
+      "Alcohol/Acetone",
+      "Safranin",
+      "Water"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Alcohol decolorizes."
+  },
+  {
+    "q": "Counterstain in Gram stain is?",
+    "options": [
+      "Crystal violet",
+      "Safranin",
+      "Iodine",
+      "Methylene blue"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Safranin counterstain."
+  },
+  {
+    "q": "Gram-positive have?",
+    "options": [
+      "Thin peptidoglycan",
+      "Thick peptidoglycan",
+      "Outer membrane",
+      "LPS"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Thick peptidoglycan."
+  },
+  {
+    "q": "Gram-negative have?",
+    "options": [
+      "Thick wall",
+      "Outer membrane with LPS",
+      "Teichoic acid",
+      "No wall"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Outer membrane + LPS."
+  },
+  {
+    "q": "Teichoic acids are in?",
+    "options": [
+      "Gram-negative",
+      "Gram-positive",
+      "Fungi",
+      "Viruses"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Gram-positive wall."
+  },
+  {
+    "q": "Acid-fast stain is used for?",
+    "options": [
+      "E. coli",
+      "Mycobacterium",
+      "Staphylococcus",
+      "Bacillus"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Mycobacterium is acid-fast."
+  },
+  {
+    "q": "Acid-fast stain name is?",
+    "options": [
+      "Gram stain",
+      "Ziehl-Neelsen",
+      "Capsule stain",
+      "Flagella stain"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Ziehl-Neelsen."
+  },
+  {
+    "q": "Acid-fast bacteria retain?",
+    "options": [
+      "Crystal violet",
+      "Carbol fuchsin",
+      "Safranin",
+      "Methylene blue"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Retain carbol fuchsin, red."
+  },
+  {
+    "q": "Mycolic acid is in wall of?",
+    "options": [
+      "Mycobacterium",
+      "E. coli",
+      "Staphylococcus",
+      "Streptococcus"
+    ],
+    "answer": 0,
+    "topic": "Staining",
+    "explain": "Waxy mycolic acid."
+  },
+  {
+    "q": "Endospore stain uses?",
+    "options": [
+      "Crystal violet",
+      "Malachite green",
+      "Safranin",
+      "Iodine"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Malachite green for spores."
+  },
+  {
+    "q": "Capsule stain shows capsule as?",
+    "options": [
+      "Purple",
+      "Clear halo",
+      "Pink",
+      "Green"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Capsule unstained halo."
+  },
+  {
+    "q": "Simple stain uses?",
+    "options": [
+      "One dye",
+      "Two dyes",
+      "Three dyes",
+      "No dye"
+    ],
+    "answer": 0,
+    "topic": "Staining",
+    "explain": "One dye."
+  },
+  {
+    "q": "Negative staining stains?",
+    "options": [
+      "Cell",
+      "Background",
+      "Nucleus",
+      "Wall"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Background dark, cell clear."
+  },
+  {
+    "q": "Lactophenol cotton blue is for?",
+    "options": [
+      "Bacteria",
+      "Fungi",
+      "Viruses",
+      "Protozoa"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Fungal stain."
+  },
+  {
+    "q": "India ink is used for?",
+    "options": [
+      "Gram stain",
+      "Capsule",
+      "Flagella",
+      "Spore"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Capsule / negative stain."
+  },
+  {
+    "q": "Flagella stain is difficult because flagella are?",
+    "options": [
+      "Too thick",
+      "Too thin",
+      "Too coloured",
+      "Too many"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Thin, need mordant."
+  },
+  {
+    "q": "Differential stain distinguishes?",
+    "options": [
+      "Two groups",
+      "One group",
+      "No groups",
+      "Only fungi"
+    ],
+    "answer": 0,
+    "topic": "Staining",
+    "explain": "Differential = groups."
+  },
+  {
+    "q": "Smear preparation requires?",
+    "options": [
+      "Heat fixation",
+      "Cold fixation",
+      "No fixation",
+      "Freezing"
+    ],
+    "answer": 0,
+    "topic": "Staining",
+    "explain": "Heat fix smear."
+  },
+  {
+    "q": "Why heat fix?",
+    "options": [
+      "Kill and attach cells",
+      "Stain cells",
+      "Magnify",
+      "Kill stain"
+    ],
+    "answer": 0,
+    "topic": "Staining",
+    "explain": "Fix cells to slide."
+  },
+  {
+    "q": "Staining increases?",
+    "options": [
+      "Size",
+      "Contrast",
+      "Motility",
+      "Growth"
+    ],
+    "answer": 1,
+    "topic": "Staining",
+    "explain": "Contrast for visibility."
+  },
+  {
+    "q": "Cocci are?",
+    "options": [
+      "Rods",
+      "Spheres",
+      "Spirals",
+      "Commas"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Cocci = spheres."
+  },
+  {
+    "q": "Bacilli are?",
+    "options": [
+      "Spheres",
+      "Rods",
+      "Spirals",
+      "Filaments"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Bacilli = rods."
+  },
+  {
+    "q": "Vibrios are?",
+    "options": [
+      "Comma-shaped",
+      "Spiral",
+      "Spherical",
+      "Filamentous"
+    ],
+    "answer": 0,
+    "topic": "Anatomy",
+    "explain": "Vibrio comma."
+  },
+  {
+    "q": "Spirilla are?",
+    "options": [
+      "Rigid spirals",
+      "Flexible spirals",
+      "Spheres",
+      "Rods"
+    ],
+    "answer": 0,
+    "topic": "Anatomy",
+    "explain": "Rigid spirals."
+  },
+  {
+    "q": "Spirochaetes are?",
+    "options": [
+      "Flexible spirals",
+      "Rigid spirals",
+      "Spheres",
+      "Rods"
+    ],
+    "answer": 0,
+    "topic": "Anatomy",
+    "explain": "Flexible spirals."
+  },
+  {
+    "q": "Staphylococcus arrangement is?",
+    "options": [
+      "Chains",
+      "Clusters",
+      "Pairs",
+      "Tetrads"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Grape-like clusters."
+  },
+  {
+    "q": "Streptococcus arrangement is?",
+    "options": [
+      "Clusters",
+      "Chains",
+      "Pairs",
+      "Singles"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Chains."
+  },
+  {
+    "q": "Diplococci are?",
+    "options": [
+      "Pairs",
+      "Chains",
+      "Clusters",
+      "Tetrads"
+    ],
+    "answer": 0,
+    "topic": "Anatomy",
+    "explain": "Pairs."
+  },
+  {
+    "q": "Colonial morphology includes?",
+    "options": [
+      "Colour, margin, elevation",
+      "Only size",
+      "Only colour",
+      "Only smell"
+    ],
+    "answer": 0,
+    "topic": "Anatomy",
+    "explain": "Colony shape, colour, margin, elevation."
+  },
+  {
+    "q": "Hyphae are?",
+    "options": [
+      "Yeast cells",
+      "Thread-like fungal filaments",
+      "Bacterial rods",
+      "Viral capsids"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Hyphae = fungal threads."
+  },
+  {
+    "q": "Mycelium is?",
+    "options": [
+      "Single hypha",
+      "Mass of hyphae",
+      "Yeast bud",
+      "Spore"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Network of hyphae."
+  },
+  {
+    "q": "Yeasts are?",
+    "options": [
+      "Filamentous",
+      "Unicellular fungi",
+      "Bacteria",
+      "Viruses"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Yeast unicellular."
+  },
+  {
+    "q": "Yeast reproduces by?",
+    "options": [
+      "Binary fission",
+      "Budding",
+      "Conjugation",
+      "Fragmentation"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Budding."
+  },
+  {
+    "q": "Moulds are?",
+    "options": [
+      "Unicellular",
+      "Filamentous fungi",
+      "Bacteria",
+      "Algae"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Moulds filamentous."
+  },
+  {
+    "q": "Fungi are?",
+    "options": [
+      "Prokaryotic",
+      "Eukaryotic heterotrophs",
+      "Acellular",
+      "Photosynthetic"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Eukaryotic heterotrophs."
+  },
+  {
+    "q": "Fungi store food as?",
+    "options": [
+      "Starch",
+      "Glycogen",
+      "Protein",
+      "Fat only"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Glycogen / starch in notes."
+  },
+  {
+    "q": "Fungi lack?",
+    "options": [
+      "Cell wall",
+      "Chlorophyll",
+      "Nucleus",
+      "Mitochondria"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "No chlorophyll."
+  },
+  {
+    "q": "Septate hyphae have?",
+    "options": [
+      "No walls",
+      "Cross-walls",
+      "No nuclei",
+      "No cytoplasm"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Septa = cross-walls."
+  },
+  {
+    "q": "Aseptate hyphae are?",
+    "options": [
+      "Septate",
+      "Coenocytic, no septa",
+      "Yeast",
+      "Bacterial"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Coenocytic."
+  },
+  {
+    "q": "Candida is?",
+    "options": [
+      "Mould",
+      "Yeast",
+      "Bacteria",
+      "Virus"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Candida yeast."
+  },
+  {
+    "q": "Aspergillus is?",
+    "options": [
+      "Yeast",
+      "Mould",
+      "Bacteria",
+      "Protozoa"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Aspergillus mould."
+  },
+  {
+    "q": "Penicillium is?",
+    "options": [
+      "Yeast",
+      "Mould",
+      "Bacteria",
+      "Algae"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Penicillium mould."
+  },
+  {
+    "q": "Saccharomyces cerevisiae is used for?",
+    "options": [
+      "Bread and beer",
+      "Milk",
+      "Cheese",
+      "Vinegar"
+    ],
+    "answer": 0,
+    "topic": "Anatomy",
+    "explain": "Baker's/brewer's yeast."
+  },
+  {
+    "q": "Rhizopus is?",
+    "options": [
+      "Yeast",
+      "Bread mould",
+      "Bacteria",
+      "Virus"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Bread mould."
+  },
+  {
+    "q": "Fungal spores are for?",
+    "options": [
+      "Movement",
+      "Reproduction",
+      "Photosynthesis",
+      "Attachment"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Reproduction."
+  },
+  {
+    "q": "Bacterial colony on agar is?",
+    "options": [
+      "Single cell",
+      "Visible mass of cells",
+      "Virus",
+      "Spore"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Colony = many cells."
+  },
+  {
+    "q": "Bacterial growth on agar is called?",
+    "options": [
+      "Culture",
+      "Colony",
+      "Smear",
+      "Stain"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Colony."
+  },
+  {
+    "q": "Motility in bacteria is by?",
+    "options": [
+      "Pili",
+      "Flagella",
+      "Capsule",
+      "Spore"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Flagella."
+  },
+  {
+    "q": "Chemotaxis is movement toward?",
+    "options": [
+      "Light only",
+      "Chemical attractant",
+      "Heat only",
+      "Sound"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Chemical gradient."
+  },
+  {
+    "q": "Bacterial cell membrane does?",
+    "options": [
+      "Photosynthesis only",
+      "Controls entry, respiration",
+      "Makes wall",
+      "Makes capsule"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Selective barrier + respiration."
+  },
+  {
+    "q": "Cytoplasm in bacteria is site of?",
+    "options": [
+      "Photosynthesis",
+      "Metabolism",
+      "Nucleus",
+      "Wall synthesis"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Metabolic reactions."
+  },
+  {
+    "q": "Ribosomes make?",
+    "options": [
+      "DNA",
+      "Proteins",
+      "Lipids",
+      "Wall"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Protein synthesis."
+  },
+  {
+    "q": "Nucleoid contains?",
+    "options": [
+      "RNA only",
+      "DNA",
+      "Protein only",
+      "Lipid"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "DNA."
+  },
+  {
+    "q": "Slime layer helps?",
+    "options": [
+      "Movement",
+      "Attachment",
+      "Photosynthesis",
+      "Respiration"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Attachment + protection."
+  },
+  {
+    "q": "Cytochemistry studies?",
+    "options": [
+      "Cell shape only",
+      "Localization of cell components by staining",
+      "Growth only",
+      "Disease only"
+    ],
+    "answer": 1,
+    "topic": "Anatomy",
+    "explain": "Localization via staining."
+  },
+  {
+    "q": "E. coli lives in?",
+    "options": [
+      "Soil",
+      "Intestine of warm-blooded animals",
+      "Skin",
+      "Air"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Intestine."
+  },
+  {
+    "q": "E. coli in water indicates?",
+    "options": [
+      "Clean water",
+      "Faecal pollution",
+      "Salt",
+      "Acid"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Faecal indicator."
+  },
+  {
+    "q": "Staphylococcus lives on?",
+    "options": [
+      "Soil",
+      "Skin and nose",
+      "Intestine",
+      "Water"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Skin/nose."
+  },
+  {
+    "q": "Bacillus lives in?",
+    "options": [
+      "Soil, dust, air",
+      "Intestine only",
+      "Skin only",
+      "Water only"
+    ],
+    "answer": 0,
+    "topic": "Genera",
+    "explain": "Soil, dust, air."
+  },
+  {
+    "q": "Streptomyces lives in?",
+    "options": [
+      "Skin",
+      "Soil",
+      "Intestine",
+      "Blood"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Soil."
+  },
+  {
+    "q": "Clostridium forms?",
+    "options": [
+      "Capsule",
+      "Endospores",
+      "No spores",
+      "Pili only"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Endospores."
+  },
+  {
+    "q": "Pseudomonas is?",
+    "options": [
+      "Gram-positive",
+      "Gram-negative rod",
+      "Coccus",
+      "Fungus"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Gram-negative rod."
+  },
+  {
+    "q": "Salmonella causes?",
+    "options": [
+      "Cholera",
+      "Typhoid",
+      "Tuberculosis",
+      "Malaria"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Typhoid."
+  },
+  {
+    "q": "Vibrio cholerae causes?",
+    "options": [
+      "Typhoid",
+      "Cholera",
+      "TB",
+      "Tetanus"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Cholera."
+  },
+  {
+    "q": "Mycobacterium tuberculosis causes?",
+    "options": [
+      "Cholera",
+      "Tuberculosis",
+      "Typhoid",
+      "Malaria"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "TB."
+  },
+  {
+    "q": "Lactobacillus makes?",
+    "options": [
+      "Ethanol",
+      "Lactic acid",
+      "Acetic acid",
+      "Methane"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Lactic acid."
+  },
+  {
+    "q": "Lactobacillus used for?",
+    "options": [
+      "Yoghurt and cheese",
+      "Bread",
+      "Beer",
+      "Vinegar"
+    ],
+    "answer": 0,
+    "topic": "Genera",
+    "explain": "Yoghurt."
+  },
+  {
+    "q": "Acetobacter makes?",
+    "options": [
+      "Lactic acid",
+      "Acetic acid / vinegar",
+      "Ethanol",
+      "Citric acid"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Vinegar."
+  },
+  {
+    "q": "Aspergillus niger makes?",
+    "options": [
+      "Penicillin",
+      "Citric acid",
+      "Streptomycin",
+      "Insulin"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Citric acid."
+  },
+  {
+    "q": "Penicillium makes?",
+    "options": [
+      "Streptomycin",
+      "Penicillin",
+      "Insulin",
+      "Vinegar"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Penicillin."
+  },
+  {
+    "q": "Streptomyces makes?",
+    "options": [
+      "Penicillin",
+      "Streptomycin",
+      "Insulin",
+      "Citric acid"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Streptomycin."
+  },
+  {
+    "q": "Rhizobium does?",
+    "options": [
+      "Denitrification",
+      "Nitrogen fixation",
+      "Nitrification",
+      "Photosynthesis"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Fixes nitrogen in legumes."
+  },
+  {
+    "q": "Azotobacter does?",
+    "options": [
+      "Nitrogen fixation",
+      "Denitrification",
+      "Nitrification",
+      "Fermentation"
+    ],
+    "answer": 0,
+    "topic": "Genera",
+    "explain": "Free-living N-fixer."
+  },
+  {
+    "q": "Nitrosomonas converts?",
+    "options": [
+      "Nitrite to nitrate",
+      "Ammonia to nitrite",
+      "Nitrate to nitrogen",
+      "Nitrogen to ammonia"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Ammonia to nitrite."
+  },
+  {
+    "q": "Nitrobacter converts?",
+    "options": [
+      "Ammonia to nitrite",
+      "Nitrite to nitrate",
+      "Nitrogen to ammonia",
+      "Nitrate to nitrogen"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Nitrite to nitrate."
+  },
+  {
+    "q": "Catalase test: bubbles mean?",
+    "options": [
+      "Positive",
+      "Negative",
+      "No enzyme",
+      "Contamination"
+    ],
+    "answer": 0,
+    "topic": "Genera",
+    "explain": "Bubbles = catalase positive."
+  },
+  {
+    "q": "Staphylococcus is catalase?",
+    "options": [
+      "Positive",
+      "Negative",
+      "Variable",
+      "No test"
+    ],
+    "answer": 0,
+    "topic": "Genera",
+    "explain": "Staph positive."
+  },
+  {
+    "q": "Streptococcus is catalase?",
+    "options": [
+      "Positive",
+      "Negative",
+      "Variable",
+      "Not tested"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Strep negative."
+  },
+  {
+    "q": "Coagulase positive is?",
+    "options": [
+      "Staph aureus",
+      "Strep",
+      "E. coli",
+      "Pseudomonas"
+    ],
+    "answer": 0,
+    "topic": "Genera",
+    "explain": "S. aureus positive."
+  },
+  {
+    "q": "Oxidase positive is?",
+    "options": [
+      "E. coli",
+      "Pseudomonas",
+      "Staphylococcus",
+      "Streptococcus"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Pseudomonas positive."
+  },
+  {
+    "q": "IMViC for E. coli is?",
+    "options": [
+      "++--",
+      "--++",
+      "+-+-",
+      "-+-+"
+    ],
+    "answer": 0,
+    "topic": "Genera",
+    "explain": "E. coli ++--."
+  },
+  {
+    "q": "MacConkey agar selects for?",
+    "options": [
+      "Gram-positive",
+      "Gram-negative",
+      "Fungi",
+      "Viruses"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Gram-negative."
+  },
+  {
+    "q": "Mannitol Salt Agar selects for?",
+    "options": [
+      "E. coli",
+      "Staphylococcus",
+      "Pseudomonas",
+      "Streptococcus"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "High salt, Staph."
+  },
+  {
+    "q": "Blood agar is?",
+    "options": [
+      "Selective",
+      "Enriched",
+      "Differential only",
+      "Minimal"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Enriched."
+  },
+  {
+    "q": "Sabouraud agar is for?",
+    "options": [
+      "Bacteria",
+      "Fungi",
+      "Viruses",
+      "Protozoa"
+    ],
+    "answer": 1,
+    "topic": "Genera",
+    "explain": "Fungi."
+  },
+  {
+    "q": "Air has?",
+    "options": [
+      "Resident flora",
+      "No resident flora",
+      "Many nutrients",
+      "Water for growth"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Air has no resident flora."
+  },
+  {
+    "q": "Air microbes are?",
+    "options": [
+      "Resident",
+      "Transient",
+      "Permanent",
+      "Growing"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Transient, carried on dust."
+  },
+  {
+    "q": "Air microbes carried on?",
+    "options": [
+      "Dust, droplets, aerosols",
+      "Soil only",
+      "Water only",
+      "Food only"
+    ],
+    "answer": 0,
+    "topic": "Environment",
+    "explain": "Dust/droplets."
+  },
+  {
+    "q": "Settle plate method is?",
+    "options": [
+      "Open plate exposed",
+      "Machine draws air",
+      "Filter air",
+      "Boiling"
+    ],
+    "answer": 0,
+    "topic": "Environment",
+    "explain": "Open plate by gravity."
+  },
+  {
+    "q": "Air sampler measures?",
+    "options": [
+      "Per cubic metre",
+      "Per gram",
+      "Per litre water",
+      "Per plate only"
+    ],
+    "answer": 0,
+    "topic": "Environment",
+    "explain": "Counts per m3."
+  },
+  {
+    "q": "HEPA filters?",
+    "options": [
+      "Kill microbes",
+      "Trap particles",
+      "Add nutrients",
+      "Grow microbes"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Trap particles."
+  },
+  {
+    "q": "Food spoilage is?",
+    "options": [
+      "Food becomes unfit",
+      "Food becomes better",
+      "Fermentation only",
+      "Preservation"
+    ],
+    "answer": 0,
+    "topic": "Environment",
+    "explain": "Unfit to eat."
+  },
+  {
+    "q": "Food contamination sources include?",
+    "options": [
+      "Soil, water, handlers",
+      "Air only",
+      "Soil only",
+      "Handlers only"
+    ],
+    "answer": 0,
+    "topic": "Environment",
+    "explain": "Soil, water, air, handlers."
+  },
+  {
+    "q": "Most bacteria prefer pH?",
+    "options": [
+      "Acid",
+      "Near-neutral",
+      "Alkaline",
+      "Very acid"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Near-neutral."
+  },
+  {
+    "q": "Yeasts and moulds tolerate?",
+    "options": [
+      "Neutral only",
+      "Acid",
+      "Alkaline only",
+      "Salt only"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Acid tolerant."
+  },
+  {
+    "q": "Staph aureus toxin in food is?",
+    "options": [
+      "Heat-labile",
+      "Heat-stable enterotoxin",
+      "Cold-labile",
+      "Acid-labile"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Heat-stable."
+  },
+  {
+    "q": "Clostridium botulinum toxin in?",
+    "options": [
+      "Fresh food",
+      "Badly canned food",
+      "Milk only",
+      "Bread"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Canned food."
+  },
+  {
+    "q": "Aflatoxin from Aspergillus flavus in?",
+    "options": [
+      "Milk",
+      "Groundnut and maize",
+      "Meat",
+      "Water"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Groundnut/maize."
+  },
+  {
+    "q": "Aflatoxin can cause?",
+    "options": [
+      "Liver cancer",
+      "Malaria",
+      "TB",
+      "Cholera"
+    ],
+    "answer": 0,
+    "topic": "Environment",
+    "explain": "Liver cancer."
+  },
+  {
+    "q": "Milk is good medium because?",
+    "options": [
+      "No nutrients",
+      "Rich nutrients",
+      "Acid only",
+      "Cold only"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Rich nutrients."
+  },
+  {
+    "q": "Pasteurization of milk?",
+    "options": [
+      "Boils",
+      "Heats to kill pathogens",
+      "Freezes",
+      "Filters"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Heat kills pathogens."
+  },
+  {
+    "q": "Methylene blue test for milk checks?",
+    "options": [
+      "Fat",
+      "Bacterial load",
+      "Protein",
+      "Sugar"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Bacterial activity."
+  },
+  {
+    "q": "Coliforms in milk indicate?",
+    "options": [
+      "Clean",
+      "Contamination",
+      "Pasteurization",
+      "Fat"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Contamination."
+  },
+  {
+    "q": "Water indicator organism is?",
+    "options": [
+      "Staph",
+      "E. coli / coliforms",
+      "Pseudomonas",
+      "Bacillus"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Coliforms."
+  },
+  {
+    "q": "MPN means?",
+    "options": [
+      "Most Probable Number",
+      "Most Possible Number",
+      "Minimum Probable Number",
+      "Maximum Plate Number"
+    ],
+    "answer": 0,
+    "topic": "Environment",
+    "explain": "Most Probable Number."
+  },
+  {
+    "q": "Water treatment includes?",
+    "options": [
+      "Chlorination",
+      "Fermentation",
+      "Pasteurization",
+      "Freezing"
+    ],
+    "answer": 0,
+    "topic": "Environment",
+    "explain": "Chlorination."
+  },
+  {
+    "q": "Soil has per gram?",
+    "options": [
+      "Few microbes",
+      "Billions of microbes",
+      "No microbes",
+      "Only fungi"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Billions."
+  },
+  {
+    "q": "Rhizosphere is?",
+    "options": [
+      "Around roots",
+      "Deep soil",
+      "Topsoil only",
+      "Air"
+    ],
+    "answer": 0,
+    "topic": "Environment",
+    "explain": "Zone around roots."
+  },
+  {
+    "q": "Soil microbes highest in?",
+    "options": [
+      "Deep soil",
+      "Topsoil / rhizosphere",
+      "Subsoil",
+      "Rock"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Topsoil."
+  },
+  {
+    "q": "Decomposition in soil makes?",
+    "options": [
+      "Humus",
+      "Acid only",
+      "Salt",
+      "Water"
+    ],
+    "answer": 0,
+    "topic": "Environment",
+    "explain": "Humus."
+  },
+  {
+    "q": "Denitrification returns nitrogen as?",
+    "options": [
+      "Nitrate",
+      "Gas to air",
+      "Ammonia",
+      "Nitrite"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Nitrogen gas."
+  },
+  {
+    "q": "Serial dilution and plate count counts?",
+    "options": [
+      "Colonies per gram",
+      "Cells per air",
+      "Spores only",
+      "Fungi only"
+    ],
+    "answer": 0,
+    "topic": "Environment",
+    "explain": "Colonies per gram."
+  },
+  {
+    "q": "Enrichment culture?",
+    "options": [
+      "Favours one group",
+      "Kills all",
+      "Counts all",
+      "No growth"
+    ],
+    "answer": 0,
+    "topic": "Environment",
+    "explain": "Favours particular group."
+  },
+  {
+    "q": "Bioremediation uses microbes to?",
+    "options": [
+      "Clean oil spills",
+      "Make food",
+      "Cause disease",
+      "Spoil food"
+    ],
+    "answer": 0,
+    "topic": "Environment",
+    "explain": "Clean up pollution."
+  },
+  {
+    "q": "Sewage treatment uses?",
+    "options": [
+      "Microbes",
+      "Chemicals only",
+      "Heat only",
+      "Filtration only"
+    ],
+    "answer": 0,
+    "topic": "Environment",
+    "explain": "Microbes treat sewage."
+  },
+  {
+    "q": "Mycorrhizal fungi help roots take up?",
+    "options": [
+      "Nitrogen only",
+      "Water and phosphorus",
+      "Oxygen only",
+      "Carbon"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Water and phosphorus."
+  },
+  {
+    "q": "Bacillus thuringiensis used as?",
+    "options": [
+      "Fertilizer",
+      "Natural insecticide",
+      "Antibiotic",
+      "Vinegar"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Insecticide."
+  },
+  {
+    "q": "Antibiotic resistance is due to?",
+    "options": [
+      "Overuse",
+      "Underuse",
+      "No use",
+      "Vaccines"
+    ],
+    "answer": 0,
+    "topic": "Environment",
+    "explain": "Overuse selects resistant strains."
+  },
+  {
+    "q": "Airborne disease example?",
+    "options": [
+      "Cholera",
+      "Tuberculosis",
+      "Typhoid",
+      "Malaria"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "TB airborne."
+  },
+  {
+    "q": "Foodborne illness from Salmonella is via?",
+    "options": [
+      "Air",
+      "Contaminated food",
+      "Water only",
+      "Soil only"
+    ],
+    "answer": 1,
+    "topic": "Environment",
+    "explain": "Contaminated food."
+  },
+  [
+    "Milk is an excellent medium for microbes because it is?",
+    [
+      "Acidic",
+      "Rich in lactose, protein, vitamins and water",
+      "Dry",
+      "Salty"
+    ],
+    1,
+    "Milk/Dairy",
+    "Milk has lactose, protein, fat, vitamins."
+  ],
+  [
+    "Pasteurization temperature for HTST is?",
+    [
+      "63C for 30min",
+      "72C for 15 seconds",
+      "100C for 1hr",
+      "0C for 1hr"
+    ],
+    1,
+    "Milk/Dairy",
+    "HTST = 72C 15 sec."
+  ],
+  [
+    "LTLT pasteurization is?",
+    [
+      "72C 15s",
+      "63C 30min",
+      "100C 15s",
+      "50C 1hr"
+    ],
+    1,
+    "Milk/Dairy",
+    "LTLT = 63C 30 min."
+  ],
+  [
+    "Phosphatase test checks if milk was?",
+    [
+      "Boiled",
+      "Properly pasteurized",
+      "Contaminated",
+      "Diluted"
+    ],
+    1,
+    "Milk/Dairy",
+    "Phosphatase destroyed by pasteurization."
+  ],
+  [
+    "Methylene Blue Reduction Test (MBRT) measures?",
+    [
+      "Fat",
+      "Bacterial load / keeping quality",
+      "Protein",
+      "Sugar"
+    ],
+    1,
+    "Milk/Dairy",
+    "Faster decolourization = more bacteria."
+  ],
+  [
+    "Yoghurt is made by?",
+    [
+      "Lactobacillus + Streptococcus thermophilus",
+      "E. coli",
+      "Staphylococcus",
+      "Penicillium"
+    ],
+    0,
+    "Milk/Dairy",
+    "Yoghurt cultures."
+  ],
+  [
+    "Cheese making uses?",
+    [
+      "Lactic acid bacteria + rennet",
+      "Yeast only",
+      "Virus",
+      "Mould only"
+    ],
+    0,
+    "Milk/Dairy",
+    "Lactic acid + rennet curdles milk."
+  ],
+  [
+    "Mastitis is?",
+    [
+      "Infection of udder",
+      "Infection of milk bottle",
+      "Spoilage of cheese",
+      "Disease of soil"
+    ],
+    0,
+    "Milk/Dairy",
+    "Udder infection contaminates milk."
+  ],
+  [
+    "Souring of milk is caused by?",
+    [
+      "Lactic acid bacteria",
+      "Viruses",
+      "Protozoa",
+      "Algae"
+    ],
+    0,
+    "Milk/Dairy",
+    "Lactose to lactic acid."
+  ],
+  [
+    "Kefir / Nono are examples of?",
+    [
+      "Fermented milk",
+      "Pasteurized milk",
+      "Sterilized milk",
+      "Skim milk"
+    ],
+    0,
+    "Milk/Dairy",
+    "Fermented milk products."
+  ],
+  [
+    "Sterilized milk is heated to?",
+    [
+      "72C",
+      "110-120C under pressure",
+      "63C",
+      "40C"
+    ],
+    1,
+    "Milk/Dairy",
+    "UHT / sterilization high temp."
+  ],
+  [
+    "Coliforms in milk indicate?",
+    [
+      "Good quality",
+      "Faecal / poor hygiene",
+      "High fat",
+      "High protein"
+    ],
+    1,
+    "Milk/Dairy",
+    "Coliform = hygiene indicator."
+  ],
+  [
+    "Psychrotrophs in refrigerated milk cause?",
+    [
+      "Sweet curdling",
+      "Bitterness / spoilage even in fridge",
+      "No spoilage",
+      "Colour only"
+    ],
+    1,
+    "Milk/Dairy",
+    "Grow at cold temp."
+  ],
+  [
+    "Clostridium in milk causes?",
+    [
+      "Late blowing in cheese",
+      "Early blowing",
+      "No effect",
+      "Sweet taste"
+    ],
+    0,
+    "Milk/Dairy",
+    "Gas causes late blowing."
+  ],
+  [
+    "Brucella in raw milk causes?",
+    [
+      "Brucellosis",
+      "Cholera",
+      "TB",
+      "Malaria"
+    ],
+    0,
+    "Milk/Dairy",
+    "Brucellosis from raw milk."
+  ],
+  [
+    "Indicator organism for faecal pollution in water is?",
+    [
+      "Staphylococcus",
+      "E. coli / coliforms",
+      "Bacillus",
+      "Pseudomonas"
+    ],
+    1,
+    "Water",
+    "E. coli in faeces."
+  ],
+  [
+    "MPN stands for?",
+    [
+      "Most Probable Number",
+      "Most Possible Number",
+      "Minimum Plate Number",
+      "Maximum Probable Number"
+    ],
+    0,
+    "Water",
+    "MPN = Most Probable Number."
+  ],
+  [
+    "MPN uses?",
+    [
+      "Multiple tube fermentation",
+      "Single plate",
+      "Microscope only",
+      "Filtration only"
+    ],
+    0,
+    "Water",
+    "Presumptive, confirmed, completed tests."
+  ],
+  [
+    "Membrane filtration for water uses filter pore size?",
+    [
+      "0.45 micrometre",
+      "5 micrometre",
+      "10 micrometre",
+      "1 mm"
+    ],
+    0,
+    "Water",
+    "0.45um traps bacteria."
+  ],
+  [
+    "Chlorination of water kills microbes by?",
+    [
+      "Oxidation",
+      "Heating",
+      "Filtration",
+      "Freezing"
+    ],
+    0,
+    "Water",
+    "Chlorine oxidizes cells."
+  ],
+  [
+    "Residual chlorine is needed to?",
+    [
+      "Protect water in pipes",
+      "Make taste",
+      "Add nutrients",
+      "Colour water"
+    ],
+    0,
+    "Water",
+    "Residual protects distribution."
+  ],
+  [
+    "Waterborne diseases include?",
+    [
+      "Cholera, typhoid, dysentery",
+      "Malaria, TB",
+      "HIV, hepatitis B",
+      "Ringworm"
+    ],
+    0,
+    "Water",
+    "Cholera, typhoid."
+  ],
+  [
+    "BOD means?",
+    [
+      "Biochemical Oxygen Demand",
+      "Biological Oxygen Disease",
+      "Bacterial Oxygen Density",
+      "Basic Oxygen Demand"
+    ],
+    0,
+    "Water",
+    "BOD measures organic pollution."
+  ],
+  [
+    "High BOD means?",
+    [
+      "Clean water",
+      "High organic pollution",
+      "No microbes",
+      "Pure water"
+    ],
+    1,
+    "Water",
+    "More oxygen used."
+  ],
+  [
+    "Coagulation in water treatment uses?",
+    [
+      "Alum",
+      "Salt",
+      "Sugar",
+      "Acid"
+    ],
+    0,
+    "Water",
+    "Alum coagulates particles."
+  ],
+  [
+    "Flocculation, sedimentation, filtration, disinfection is?",
+    [
+      "Water treatment sequence",
+      "Milk treatment",
+      "Soil treatment",
+      "Air treatment"
+    ],
+    0,
+    "Water",
+    "Water treatment steps."
+  ],
+  [
+    "Faecal streptococci in water indicate?",
+    [
+      "Recent faecal pollution",
+      "Old pollution",
+      "Clean water",
+      "Chemical pollution"
+    ],
+    0,
+    "Water",
+    "Faecal streptococci."
+  ],
+  [
+    "Vibrio cholerae in water causes?",
+    [
+      "Cholera",
+      "Typhoid",
+      "Dysentery",
+      "Hepatitis A"
+    ],
+    0,
+    "Water",
+    "Cholera."
+  ],
+  [
+    "Salmonella Typhi in water causes?",
+    [
+      "Typhoid",
+      "Cholera",
+      "Malaria",
+      "TB"
+    ],
+    0,
+    "Water",
+    "Typhoid fever."
+  ],
+  [
+    "Boiling water kills?",
+    [
+      "Most pathogens",
+      "Only viruses",
+      "Only fungi",
+      "No microbes"
+    ],
+    0,
+    "Water",
+    "Boiling kills vegetative pathogens."
+  ],
+  [
+    "Soil with highest microbes is?",
+    [
+      "Subsoil",
+      "Topsoil / rhizosphere",
+      "Bedrock",
+      "Deep clay"
+    ],
+    1,
+    "Soil",
+    "Topsoil rich in organic matter."
+  ],
+  [
+    "Rhizosphere is zone around?",
+    [
+      "Roots",
+      "Leaves",
+      "Stem",
+      "Flower"
+    ],
+    0,
+    "Soil",
+    "Around roots."
+  ],
+  [
+    "Roots release in rhizosphere?",
+    [
+      "Sugars and amino acids",
+      "Antibiotics only",
+      "Water only",
+      "Salt"
+    ],
+    0,
+    "Soil",
+    "Root exudates feed microbes."
+  ],
+  [
+    "Humus is formed by?",
+    [
+      "Decomposition of organic matter",
+      "Burning",
+      "Flooding",
+      "Drying"
+    ],
+    0,
+    "Soil",
+    "Decomposition -> humus."
+  ],
+  [
+    "Nitrogen fixation converts?",
+    [
+      "N2 to ammonia",
+      "Ammonia to nitrite",
+      "Nitrite to nitrate",
+      "Nitrate to N2"
+    ],
+    0,
+    "Soil",
+    "N2 to ammonia."
+  ],
+  [
+    "Nitrification is?",
+    [
+      "Ammonia -> nitrite -> nitrate",
+      "N2 -> ammonia",
+      "Nitrate -> N2",
+      "Ammonia -> N2"
+    ],
+    0,
+    "Soil",
+    "Nitrification two steps."
+  ],
+  [
+    "Denitrification converts nitrate to?",
+    [
+      "Ammonia",
+      "Nitrogen gas",
+      "Nitrite",
+      "Protein"
+    ],
+    1,
+    "Soil",
+    "Nitrate to N2 gas."
+  ],
+  [
+    "Ammonification is?",
+    [
+      "Organic N -> ammonia",
+      "Ammonia -> nitrite",
+      "Nitrite -> nitrate",
+      "N2 -> ammonia"
+    ],
+    0,
+    "Soil",
+    "Decay releases ammonia."
+  ],
+  [
+    "Actinomycetes in soil give soil?",
+    [
+      "Earthy smell",
+      "Sweet smell",
+      "No smell",
+      "Sour smell"
+    ],
+    0,
+    "Soil",
+    "Geosmin earthy smell."
+  ],
+  [
+    "Soil pH for most bacteria is?",
+    [
+      "Acid",
+      "Near neutral",
+      "Very alkaline",
+      "Very acid"
+    ],
+    1,
+    "Soil",
+    "Bacteria prefer neutral."
+  ],
+  [
+    "Fungi in soil prefer?",
+    [
+      "Neutral",
+      "Slightly acidic",
+      "Alkaline",
+      "Salty"
+    ],
+    1,
+    "Soil",
+    "Fungi tolerate acid."
+  ],
+  [
+    "Soil factors affecting microbes are moisture, pH, temp, organic matter, aeration and?",
+    [
+      "Depth",
+      "Colour",
+      "Weight",
+      "Smell"
+    ],
+    0,
+    "Soil",
+    "Depth / aeration."
+  ],
+  [
+    "Pseudomonas in soil does?",
+    [
+      "Decomposition, bioremediation",
+      "Nitrogen fixation only",
+      "Photosynthesis",
+      "No role"
+    ],
+    0,
+    "Soil",
+    "Decomposers."
+  ],
+  [
+    "Mycorrhiza helps plant absorb?",
+    [
+      "Water and phosphorus",
+      "Nitrogen only",
+      "Oxygen",
+      "Carbon"
+    ],
+    0,
+    "Soil",
+    "Mycorrhizal fungi."
+  ],
+  [
+    "Serial dilution for soil counts?",
+    [
+      "Colonies per gram",
+      "Cells per ml air",
+      "Spores per leaf",
+      "Virus per litre"
+    ],
+    0,
+    "Soil",
+    "CFU/g."
+  ],
+  [
+    "Zygomycetes example is?",
+    [
+      "Rhizopus",
+      "Saccharomyces",
+      "Agaricus",
+      "Penicillium"
+    ],
+    0,
+    "Fungi",
+    "Rhizopus = Zygomycetes."
+  ],
+  [
+    "Ascomycetes are called?",
+    [
+      "Sac fungi",
+      "Club fungi",
+      "Imperfect fungi",
+      "Bread moulds"
+    ],
+    0,
+    "Fungi",
+    "Ascus = sac."
+  ],
+  [
+    "Basidiomycetes are called?",
+    [
+      "Sac fungi",
+      "Club fungi",
+      "Zygote fungi",
+      "Imperfect fungi"
+    ],
+    1,
+    "Fungi",
+    "Basidium = club."
+  ],
+  [
+    "Deuteromycetes are called?",
+    [
+      "Perfect fungi",
+      "Imperfect fungi - no known sexual stage",
+      "Sac fungi",
+      "Club fungi"
+    ],
+    1,
+    "Fungi",
+    "Fungi imperfecti."
+  ],
+  [
+    "Asexual spores in fungi include?",
+    [
+      "Conidia, sporangiospores",
+      "Ascospores",
+      "Basidiospores",
+      "Zygospores"
+    ],
+    0,
+    "Fungi",
+    "Conidia asexual."
+  ],
+  [
+    "Sexual spores in Ascomycetes are?",
+    [
+      "Ascospores",
+      "Basidiospores",
+      "Zygospores",
+      "Conidia"
+    ],
+    0,
+    "Fungi",
+    "Ascospores in ascus."
+  ],
+  [
+    "Sexual spores in Basidiomycetes are?",
+    [
+      "Ascospores",
+      "Basidiospores",
+      "Zygospores",
+      "Conidia"
+    ],
+    1,
+    "Fungi",
+    "Basidiospores."
+  ],
+  [
+    "Ringworm is caused by?",
+    [
+      "Dermatophytes",
+      "Yeast",
+      "Bacteria",
+      "Virus"
+    ],
+    0,
+    "Fungi",
+    "Dermatophytes."
+  ],
+  [
+    "Candidiasis is caused by?",
+    [
+      "Candida albicans",
+      "Aspergillus",
+      "Rhizopus",
+      "Penicillium"
+    ],
+    0,
+    "Fungi",
+    "Candida."
+  ],
+  [
+    "Athlete's foot is?",
+    [
+      "Fungal infection",
+      "Bacterial",
+      "Viral",
+      "Protozoal"
+    ],
+    0,
+    "Fungi",
+    "Tinea pedis."
+  ],
+  [
+    "Aflatoxin is produced by?",
+    [
+      "Aspergillus flavus",
+      "Candida",
+      "Penicillium",
+      "Rhizopus"
+    ],
+    0,
+    "Fungi",
+    "A. flavus."
+  ],
+  [
+    "Yeast budding leaves?",
+    [
+      "Bud scar",
+      "Spore",
+      "Hypha",
+      "Capsule"
+    ],
+    0,
+    "Fungi",
+    "Bud scar on mother cell."
+  ],
+  [
+    "Dimorphic fungi can be?",
+    [
+      "Yeast and mould depending on temp",
+      "Bacteria and virus",
+      "Algae and protozoa",
+      "Two bacteria"
+    ],
+    0,
+    "Fungi",
+    "Dimorphism."
+  ],
+  [
+    "Mushroom is?",
+    [
+      "Fruiting body of Basidiomycete",
+      "Yeast",
+      "Mould",
+      "Bacteria"
+    ],
+    0,
+    "Fungi",
+    "Fruiting body."
+  ],
+  [
+    "Lichens are symbiosis of?",
+    [
+      "Fungus + algae",
+      "Bacteria + virus",
+      "Fungus + bacteria",
+      "Algae + protozoa"
+    ],
+    0,
+    "Fungi",
+    "Fungus + alga."
+  ],
+  [
+    "Light microscope uses?",
+    [
+      "Light",
+      "Electrons",
+      "Sound",
+      "X-ray"
+    ],
+    0,
+    "Microscopy",
+    "Light microscope."
+  ],
+  [
+    "Electron microscope magnification up to?",
+    [
+      "1000x",
+      "100,000x+",
+      "100x",
+      "400x"
+    ],
+    1,
+    "Microscopy",
+    "Very high magnification."
+  ],
+  [
+    "TEM shows?",
+    [
+      "Internal structure",
+      "Surface only",
+      "Live cells",
+      "Colour"
+    ],
+    0,
+    "Microscopy",
+    "Transmission = internal."
+  ],
+  [
+    "SEM shows?",
+    [
+      "Surface / 3D",
+      "Internal only",
+      "Live cells",
+      "DNA"
+    ],
+    0,
+    "Microscopy",
+    "Scanning = surface."
+  ],
+  [
+    "Dark-field microscope is good for?",
+    [
+      "Unstained, thin organisms like Treponema",
+      "Stained bacteria",
+      "Viruses",
+      "Fungi only"
+    ],
+    0,
+    "Microscopy",
+    "Dark field for spirochaetes."
+  ],
+  [
+    "Phase-contrast shows?",
+    [
+      "Live unstained cells",
+      "Dead stained cells",
+      "Viruses",
+      "DNA"
+    ],
+    0,
+    "Microscopy",
+    "Live cells contrast."
+  ],
+  [
+    "Oil immersion prevents?",
+    [
+      "Light refraction loss",
+      "Staining",
+      "Heating",
+      "Drying"
+    ],
+    0,
+    "Microscopy",
+    "Oil matches refractive index."
+  ],
+  [
+    "Eyepiece magnification is usually?",
+    [
+      "10x",
+      "100x",
+      "40x",
+      "4x"
+    ],
+    0,
+    "Microscopy",
+    "10x eyepiece."
+  ],
+  [
+    "Scanning objective is?",
+    [
+      "4x",
+      "10x",
+      "40x",
+      "100x"
+    ],
+    0,
+    "Microscopy",
+    "4x scanning."
+  ],
+  [
+    "Low power objective is?",
+    [
+      "4x",
+      "10x",
+      "40x",
+      "100x"
+    ],
+    1,
+    "Microscopy",
+    "10x low power."
+  ],
+  [
+    "High power objective is?",
+    [
+      "10x",
+      "40x",
+      "100x",
+      "4x"
+    ],
+    1,
+    "Microscopy",
+    "40x high dry."
+  ],
+  [
+    "Resolution limit of light microscope is about?",
+    [
+      "0.2 micrometre",
+      "2 micrometre",
+      "20 micrometre",
+      "200 micrometre"
+    ],
+    0,
+    "Microscopy",
+    "~0.2 um."
+  ],
+  [
+    "Total magnification with 10x eyepiece + 40x objective is?",
+    [
+      "50x",
+      "400x",
+      "40x",
+      "1000x"
+    ],
+    1,
+    "Microscopy",
+    "10x40=400."
+  ],
+  [
+    "Fluorescence microscope uses?",
+    [
+      "UV + fluorescent dyes",
+      "White light",
+      "Electrons",
+      "Sound"
+    ],
+    0,
+    "Microscopy",
+    "Fluorescent dyes."
+  ],
+  [
+    "Gram stain needs microscope because bacteria are?",
+    [
+      "Too small to see with naked eye",
+      "Too big",
+      "Coloured",
+      "Moving fast"
+    ],
+    0,
+    "Microscopy",
+    "Microscopic."
+  ],
+  [
+    "Binary fission steps are DNA replication, elongation, septum, ?",
+    [
+      "Separation",
+      "Budding",
+      "Sporulation",
+      "Conjugation"
+    ],
+    0,
+    "Reproduction",
+    "Septum then separation."
+  ],
+  [
+    "Generation time is time for?",
+    [
+      "Population to double",
+      "Cell to die",
+      "Spore to form",
+      "Cell to stain"
+    ],
+    0,
+    "Reproduction",
+    "Doubling time."
+  ],
+  [
+    "Lag phase is?",
+    [
+      "Adaptation, no growth",
+      "Rapid growth",
+      "Death",
+      "Stationary"
+    ],
+    0,
+    "Reproduction",
+    "Lag = adaptation."
+  ],
+  [
+    "Log phase is?",
+    [
+      "Rapid exponential growth",
+      "No growth",
+      "Death",
+      "Adaptation"
+    ],
+    1,
+    "Reproduction",
+    "Log = exponential."
+  ],
+  [
+    "Stationary phase is growth = death due to?",
+    [
+      "Nutrient depletion + waste",
+      "Too much food",
+      "Too much space",
+      "No microbes"
+    ],
+    0,
+    "Reproduction",
+    "Nutrients exhausted."
+  ],
+  [
+    "Death phase is?",
+    [
+      "Decline in viable cells",
+      "Rapid growth",
+      "Adaptation",
+      "Sporulation"
+    ],
+    0,
+    "Reproduction",
+    "Death phase."
+  ],
+  [
+    "Conjugation is transfer of DNA via?",
+    [
+      "Pilus / direct contact",
+      "Virus",
+      "Naked DNA uptake",
+      "Spore"
+    ],
+    0,
+    "Reproduction",
+    "Sex pilus."
+  ],
+  [
+    "Transformation is uptake of?",
+    [
+      "Naked DNA from environment",
+      "Viral DNA",
+      "Plasmid via pilus",
+      "DNA via spore"
+    ],
+    0,
+    "Reproduction",
+    "Naked DNA."
+  ],
+  [
+    "Transduction is transfer by?",
+    [
+      "Bacteriophage",
+      "Pilus",
+      "Naked DNA",
+      "Conjugation"
+    ],
+    0,
+    "Reproduction",
+    "Phage-mediated."
+  ],
+  [
+    "TSI test checks?",
+    [
+      "Sugar fermentation + H2S + gas",
+      "Catalase",
+      "Oxidase",
+      "Coagulase"
+    ],
+    0,
+    "Reproduction",
+    "Triple Sugar Iron."
+  ],
+  [
+    "Indole test detects?",
+    [
+      "Tryptophan breakdown",
+      "Lactose fermentation",
+      "Citrate use",
+      "Urease"
+    ],
+    0,
+    "Reproduction",
+    "Indole from tryptophan."
+  ],
+  [
+    "Citrate test checks if organism can use citrate as?",
+    [
+      "Sole carbon source",
+      "Nitrogen",
+      "Sulphur",
+      "Oxygen"
+    ],
+    0,
+    "Reproduction",
+    "Citrate as carbon."
+  ],
+  [
+    "Urease test detects breakdown of urea to?",
+    [
+      "Ammonia",
+      "Acid",
+      "Gas",
+      "Alcohol"
+    ],
+    0,
+    "Reproduction",
+    "Urea -> ammonia."
+  ],
+  [
+    "MR test detects?",
+    [
+      "Mixed acid fermentation",
+      "Butanediol",
+      "Citrate",
+      "Indole"
+    ],
+    0,
+    "Reproduction",
+    "Methyl Red."
+  ],
+  [
+    "VP test detects?",
+    [
+      "Acetoin / butanediol pathway",
+      "Acid",
+      "Indole",
+      "Urease"
+    ],
+    0,
+    "Reproduction",
+    "Voges-Proskauer."
+  ]
+]
